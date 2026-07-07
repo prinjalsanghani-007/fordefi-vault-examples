@@ -1,4 +1,10 @@
-# Fordefi Vault Creation Examples
+## Create Sepolia Vault
+
+
+Run:
+
+```bash
+./create-sepolia-vault.sh# Fordefi Vault Creation Examples
 
 Examples showing how to create EVM vaults using Fordefi API.
 
